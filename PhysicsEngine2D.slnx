@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PhysicsEngine/PhysicsEngine.vcxproj" Id="8063093a-8fb3-4403-9c31-68ca51eb2169" />
+</Solution>
